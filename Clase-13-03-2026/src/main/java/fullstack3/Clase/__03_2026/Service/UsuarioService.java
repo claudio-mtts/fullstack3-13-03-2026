@@ -1,0 +1,20 @@
+package fullstack3.Clase.__03_2026.Service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import fullstack3.Clase.__03_2026.Model.Usuario;
+import fullstack3.Clase.__03_2026.Repository.UsuarioRepository;
+
+@Service
+public class UsuarioService{
+    @Autowired
+    private UsuarioRepository usuarioRepository;
+
+    public List<Usuario> usuarioListar(){
+        return this.usuarioRepository.findAll();
+    }
+
+}
